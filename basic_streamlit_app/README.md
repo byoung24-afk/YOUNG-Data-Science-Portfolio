@@ -18,8 +18,8 @@ Not deployed. Run locally (see below).
 4. Run the app: `streamlit run basic_streamlit_app/main.py`
 
 ## Libraries
-- streamlit ___
-- pandas ___
+- streamlit 1.50.0
+- pandas 2.3.3
 
 ## Data
 - **Source:** [Video Game Sales dataset on Kaggle](https://www.kaggle.com/datasets/gregorysmith/videogamesales)
