@@ -3,10 +3,22 @@
 ## About This Portfolio
 Code and projects for Introduction to Data Science. Includes machine learning projects and basic data cleaning projects
 
-## Projects
-- Project 1 - Building an interactive app
-- Project 2 - Cleaning messy data
-- How it fits - Together, these show both ends of a data science workflow: preparing data and presenting it.
+## At a Glance
+
+| Project | What it is | Links |
+|---|---|---|
+| **Basic Streamlit App** (Update 1) | An interactive Streamlit app for exploring video game sales data with filters and charts. | [Code](https://github.com/byoung24-afk/YOUNG-Data-Science-Portfolio/tree/main/basic_streamlit_app) |
+| **Tidy Data Project** (Update 2) | Cleans 2008 Olympic medalist data into tidy format with pandas, then summarizes and visualizes it. | [Code](https://github.com/byoung24-afk/YOUNG-Data-Science-Portfolio/tree/main/TidyData-Project) |
+| **ML Streamlit App** (Update 3) | A supervised ML app that trains decision tree classifiers or regressors, shows performance metrics, and makes predictions. | [Code](https://github.com/byoung24-afk/YOUNG-Data-Science-Portfolio/tree/main/MLStreamlitApp) · [App](https://young-data-science-portfolio-gtifiucokeftjs7ra5djlo.streamlit.app/) |
+| **Unsupervised ML Explorer** (Final) | Finds hidden groups in unlabeled data with k-means, hierarchical clustering, and PCA. | [Code](https://github.com/byoung24-afk/YOUNG-Data-Science-Portfolio/tree/main/MLUnsupervisedApp) · [App](https://young-unsupervised-ml.streamlit.app/) |
+
+### About the Final Project
+My final app moves from **supervised** learning (Update 3, where the model learns
+from labeled answers) to **unsupervised** learning, where there are no answers and
+the model has to find structure on its own. It reuses the same Streamlit layout
+and preprocessing from my earlier apps, and adds scaling, cluster diagnostics, and
+dimension reduction. I tested it on 676 of my own force plate jumps from Notre Dame.
+
 
 
 ## 🎮 Video Game Sales — Basic Streamlit App
@@ -23,7 +35,7 @@ This project aims to clean up data from winners at the 2008 Olympics in order to
 ## Machine Learning Streamlit App
 With this app, users can pick sample data or upload a CSV. Then the user chooses the target variable for the model to predict and sets the hyperparameters with the sliders. The app then displays metrics and a confusion matrix with the given inputs.
 
-Building this app grew my understanding on ML. It helped me understanding how different prediction models are used for different circumstances. Also, my understanding on how to make models good at predicting data instead of memorizing their training set.
+Building this app grew my understanding on ML. It helped me understand how different prediction models are used for different circumstances. Also, my understanding on how to make models good at predicting data instead of memorizing their training set.
 
 This app fits my portfolio because it combines interactive Python and prediction models to make an useful app.
 
@@ -34,34 +46,22 @@ This app fits my portfolio because it combines interactive Python and prediction
 ---
 ### Repository Structure 
 ```
-Young-Data-Science-Portfolio/
+YOUNG-Data-Science-Portfolio/
 ├── README.md
-├── basic_streamlit_app/
-│   ├── README.md
-│   ├── main.py
-│   └── data/
-│       └── vgsales.csv
-└── TidyData-Project/
-    ├── README.md
-    ├── tidy_data_project.ipynb
-    └── data/
-        └── olympics_08_medalists.csv
+├── .gitignore
+├── basic_streamlit_app/      # Update 1: Video game sales app
+├── TidyData-Project/         # Update 2: Olympic medalists tidy data
+├── MLStreamlitApp/           # Update 3: Supervised ML app
+└── MLUnsupervisedApp/        # Final: Unsupervised ML explorer 
 ```
-
-Other folders ('Week_2', 'Week_3', 'Week_4', 'Week_7') hold weekly in-class exercises        
+      
 
 
 ---
 
-### How to Run the Streamlit App
-```
-pip install streamlit pandas
-streamlit run basic_streamlit_app/main.py
-```
+### How to Run
+Each project folder has its own README with setup and run instructions.
 
 ---
-
-## Coming Soon
-More projects will be added throughout the semester
 
 
