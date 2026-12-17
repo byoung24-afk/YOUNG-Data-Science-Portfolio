@@ -1,24 +1,32 @@
-# 🎮 Video Game Sales
+# 🎮 Video Game Sales Explorer
 
-## About
-With this app, you can explore how successful your favorite video games are! Use the filters in the sidebar to narrow down the results.
+## Overview
+With this app, you can explore how successful your favorite video games are!
+Use the filters in the sidebar to narrow down the results:
+- **Genre dropdown:** filters games by the genre you select
+- **Platform dropdown:** filters games by console (e.g., Wii, PS2, Xbox 360)
+- **Year slider:** shows only games released in the range you pick
+- **Interactive table:** displays the filtered results
 
-## Dataset
-- **Source:** Video Game Sales dataset from Kaggle
-- **What's in it:** One row represents a single game on one platform. Each game includes its name, release year, genre, publisher and sales in millions of copies for North America, Europe, Japan, other regions, and worldwide.
+## Deployed App
+Not deployed. Run locally (see below).
 
-## Features
-- Genre Dropdown Select Box - Filters all the games by the genre that you select.
-- Platform Dropdown Select Box - Filters games by the console they were released on (e.g., Wii, PS2, Xbox 360)
-- Year Select Slider - Let's you pick a range of release years to show only games from that time period.
-- Interactive table of the filtered results
+## How to Run Locally
+1. Clone the repo: `git clone https://github.com/byoung24-afk/YOUNG-Data-Science-Portfolio.git`
+2. Move into the repo: `cd YOUNG-Data-Science-Portfolio`
+3. Install the libraries: `pip install -r basic_streamlit_app/requirements.txt`
+4. Run the app: `streamlit run basic_streamlit_app/main.py`
 
-## How to Run
-1. Install the required packages:
-   ```
-   pip install streamlit pandas
-   ```
-2. From the root of the repository, run:
-   ```
-   streamlit run basic_streamlit_app/main.py
-   ```
+## Libraries
+- streamlit ___
+- pandas ___
+
+## Data
+- **Source:** [Video Game Sales dataset on Kaggle](https://www.kaggle.com/datasets/gregorysmith/videogamesales)
+- **What's in it:** Each row is one game on one platform, with its name, release year,
+  genre, publisher, and sales (millions of copies) for North America, Europe, Japan,
+  other regions, and worldwide.
+
+## References
+- Streamlit documentation: https://docs.streamlit.io
+- pandas documentation: https://pandas.pydata.org/docs/
